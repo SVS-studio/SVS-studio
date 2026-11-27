@@ -67,7 +67,7 @@ We combine engineering, product thinking, and continuous iteration to turn real 
 ### 📈 DEVELOPMENT ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SVS-studio&bg_color=0D1117&color=00D9FF&line=00D9FF&area=true&hide_border=true&hide_points=true" width="100%" alt="SVS development activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SVS-studio&bg_color=0D1117&color=00D9FF&line=00D9FF&area=true&hide_border=true&hide_points=true" width="100%" alt="SVS development activity graph" />
 </p>
 
 ---
